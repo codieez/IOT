@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IOT Dashboard</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell dashboard">
+      <section class="panel wide">
+        <p class="eyebrow">Live monitor</p>
+        <h1>Crash recognition dashboard</h1>
+        <p class="lede">Tracks the latest phone sensor stream and highlights crash-like spikes in motion with GPS context.</p>
+        <div class="stats">
+          <article><span>Phone clients</span><strong id="clients-phone">0</strong></article>
+          <article><span>Dashboard clients</span><strong id="clients-dashboard">0</strong></article>
+          <article><span>Motion</span><strong id="motion">-- m/s²</strong></article>
+          <article><span>Speed</span><strong id="speed">-- m/s</strong></article>
+          <article><span>Status</span><strong id="status">Waiting</strong></article>
+        </div>
+        <div class="mapcard">
+          <span>Connected phone</span>
+          <strong id="phone-label">None</strong>
+        </div>
+        <div class="mapcard">
+          <span>Phone state</span>
+          <strong id="phone-state">Waiting</strong>
+        </div>
+        <div class="mapcard">
+          <span>Location</span>
+          <strong id="coords">--</strong>
+        </div>
+        <div class="mapcard">
+          <span>Accuracy</span>
+          <strong id="accuracy">-- m</strong>
+        </div>
+        <div class="alert" id="alert">No crash detected yet.</div>
+      </section>
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/dashboard.js"></script>
+  </body>
+</html>

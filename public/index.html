@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Phone Sensor Feed</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="panel">
+        <p class="eyebrow">Phone sensor input</p>
+        <h1>Send GPS and motion from your phone</h1>
+        <p class="lede">Open this page on your phone, allow motion and location access, then keep the dashboard open on another device or tab.</p>
+        <div class="actions">
+          <button id="start">Start tracking</button>
+          <button id="stop" disabled>Stop tracking</button>
+          <a class="ghost" href="/dashboard.html">Open dashboard</a>
+        </div>
+        <div class="grid">
+          <article><span>Motion</span><strong id="motion">-- m/s²</strong></article>
+          <article><span>Speed</span><strong id="speed">-- m/s</strong></article>
+          <article><span>Latitude</span><strong id="lat">--°</strong></article>
+          <article><span>Longitude</span><strong id="lng">--°</strong></article>
+          <article><span>Accuracy</span><strong id="accuracy">-- m</strong></article>
+        </div>
+        <p id="status" class="status">Idle</p>
+      </section>
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>
